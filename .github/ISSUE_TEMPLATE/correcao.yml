@@ -1,0 +1,25 @@
+name: Correção
+description: Texto errado, link quebrado ou informação velha
+title: "Correção: "
+labels: ["correção"]
+body:
+  - type: markdown
+    attributes:
+      value: Esta página é pública. Não escreva nome, telefone, CPF nem mande foto de cliente.
+  - type: input
+    id: pagina
+    attributes:
+      label: Em qual página?
+      placeholder: Cole o link da página
+    validations:
+      required: true
+  - type: textarea
+    id: errado
+    attributes:
+      label: O que está errado?
+    validations:
+      required: true
+  - type: textarea
+    id: certo
+    attributes:
+      label: Como deveria ser?

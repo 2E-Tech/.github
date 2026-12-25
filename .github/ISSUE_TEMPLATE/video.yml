@@ -1,0 +1,49 @@
+name: Vídeo novo
+description: Planejar um vídeo antes de gravar
+title: "Vídeo: "
+labels: ["vídeo"]
+body:
+  - type: markdown
+    attributes:
+      value: Esta página é pública. Não escreva nome, telefone, CPF nem mande foto de cliente.
+  - type: dropdown
+    id: servico
+    attributes:
+      label: Sobre qual serviço?
+      options:
+        - Placa-mãe
+        - Notebook
+        - Placa de vídeo
+        - Curto e superaquecimento
+        - Montagem de PC
+        - Manutenção preventiva
+        - Outro
+    validations:
+      required: true
+  - type: input
+    id: gancho
+    attributes:
+      label: Qual frase abre o vídeo?
+      description: Os dois primeiros segundos decidem se a pessoa fica.
+      placeholder: Notebook não liga?
+    validations:
+      required: true
+  - type: textarea
+    id: cenas
+    attributes:
+      label: Quais são as cenas, em ordem?
+      placeholder: |
+        1. O defeito
+        2. A causa sendo achada
+        3. A troca
+        4. Funcionando
+    validations:
+      required: true
+  - type: checkboxes
+    id: antes
+    attributes:
+      label: Antes de gravar
+      options:
+        - label: O aparelho é da empresa, ou o cliente autorizou por escrito
+        - label: Nada na imagem identifica o cliente
+        - label: Câmera na vertical, em 60 quadros por segundo
