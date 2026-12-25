@@ -47,7 +47,7 @@ Tem dúvida? Veja as [perguntas frequentes](https://2e-tech.github.io/documentac
 
 | Repositório | Para que serve |
 |---|---|
-| [documentacao](https://github.com/2E-Tech/documentacao) | Como a empresa trabalha: serviços, atendimento, bancada, modelos para imprimir e marca, com um [site](https://2e-tech.github.io/documentacao/) para ler no celular |
+| [documentacao](https://github.com/2E-Tech/documentacao) | Como a empresa trabalha: serviços, atendimento, bancada, marca e modelos para imprimir, com um [site](https://2e-tech.github.io/documentacao/) para ler no celular |
 | [videos](https://github.com/2E-Tech/videos) | Os vídeos em Full HD a 60 fps e a [página para assistir](https://2e-tech.github.io/videos/) |
 | [.github](https://github.com/2E-Tech/.github) | Esta página e o guia de [como atualizar tudo](https://github.com/2E-Tech/.github/blob/main/CONTRIBUTING.md) |
 | [2e-tech-skills](https://github.com/Luiz-ESF/2e-tech-skills), em outra conta | Ferramentas para o Claude usadas em vídeo, anúncio e diagnóstico |
