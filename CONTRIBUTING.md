@@ -46,10 +46,13 @@ Eles são montados a partir dos mesmos arquivos e se atualizam cerca de um minut
 
 ## Quando o contato mudar
 
-1. Mude primeiro em [contato](https://github.com/2E-Tech/documentacao/blob/main/01-empresa/contato.md), que é a referência.
-2. A [busca por 2e_tech](https://github.com/search?q=org%3A2E-Tech+2e_tech&type=code) mostra os outros arquivos onde o Instagram aparece.
-3. O botão e a cidade do site estão nos [ajustes](https://github.com/2E-Tech/documentacao/blob/main/_config.yml).
-4. A busca não alcança o [perfil da organização](https://github.com/organizations/2E-Tech/settings/profile) nem o cabeçalho dos [modelos para imprimir](https://github.com/2E-Tech/documentacao/tree/main/05-modelos). Confira os dois.
+O Instagram aparece em vários lugares. Mude em todos no mesmo dia:
+
+- **Documentação e site:** comece por [contato](https://github.com/2E-Tech/documentacao/blob/main/01-empresa/contato.md) e pelos [ajustes do site](https://github.com/2E-Tech/documentacao/blob/main/_config.yml). A [conferência automática](#conferência-automática) lista as páginas que ficaram com o endereço antigo.
+- **Organização:** a [página inicial](https://github.com/2E-Tech/.github/blob/main/profile/README.md), a [ajuda](https://github.com/2E-Tech/.github/blob/main/SUPPORT.md), os [formulários](https://github.com/2E-Tech/.github/blob/main/.github/ISSUE_TEMPLATE/config.yml) e o [perfil](https://github.com/organizations/2E-Tech/settings/profile).
+- **Vídeos:** a [página de vídeos](https://github.com/2E-Tech/videos/blob/main/index.html) e o [README](https://github.com/2E-Tech/videos/blob/main/README.md).
+- **Licença:** o arquivo `LICENSE` de cada repositório.
+- **Imagens e papéis:** o banner da página inicial, o fim dos vídeos e os [modelos para imprimir](https://github.com/2E-Tech/documentacao/tree/main/05-modelos) têm o @ escrito e precisam ser refeitos.
 
 ## Mensagem do commit
 
