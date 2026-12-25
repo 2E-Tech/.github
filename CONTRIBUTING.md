@@ -1,15 +1,18 @@
 # Como atualizar os repositórios
 
-Texto se muda pelo site. Vídeo e pasta vão pelo GitHub Desktop.
+Texto se muda no navegador, aqui no GitHub. Vídeo e pasta vão pelo GitHub Desktop. Os sites se atualizam sozinhos depois.
 
 Os botões estão aqui com o nome em inglês, como no GitHub. Se o navegador traduzir a página, eles aparecem em português.
+
+> [!IMPORTANT]
+> **Tem palavra trocada no texto?** O Chrome acha que o GitHub inteiro é em inglês e "traduz" o que já está em português. O arquivo continua certo. Para resolver, clique no ícone de tradução na barra de endereço, abra os três pontos e escolha **Nunca traduzir este site**.
 
 ## Onde fica cada coisa
 
 | Quero mudar | Abra |
 |---|---|
 | A página inicial da organização | [profile/README.md](https://github.com/2E-Tech/.github/blob/main/profile/README.md) |
-| Instagram, cidade ou horário | [contato](https://github.com/2E-Tech/documentacao/blob/main/01-empresa/contato.md), que lista os outros lugares |
+| Instagram, cidade ou horário | [os lugares onde eles aparecem](#quando-o-contato-mudar) |
 | Um serviço | [serviços](https://github.com/2E-Tech/documentacao/blob/main/01-empresa/servicos.md) |
 | Como atender, orçar ou entregar | [atendimento](https://github.com/2E-Tech/documentacao/tree/main/03-atendimento) |
 | Um procedimento de bancada | [bancada](https://github.com/2E-Tech/documentacao/tree/main/04-bancada) |
@@ -25,15 +28,28 @@ Os botões estão aqui com o nome em inglês, como no GitHub. Se o navegador tra
 
 ## Enviar vídeo ou vários arquivos
 
-O site só aceita arquivo de até 25 MB. Para o resto, use o [GitHub Desktop](https://desktop.github.com).
+Pelo navegador, o GitHub só aceita arquivo de até 25 MB. Para o resto, use o [GitHub Desktop](https://desktop.github.com).
 
 1. **Só na primeira vez:** em **File > Clone repository**, escolha o repositório da 2E-Tech e a pasta no computador. Se a pasta já existe, use **File > Add local repository**.
-2. Antes de mexer, clique em **Fetch origin** e, se aparecer, em **Pull origin**. Isso traz o que mudou pelo site.
+2. Antes de mexer, clique em **Fetch origin** e, se aparecer, em **Pull origin**. Isso traz o que mudou pelo navegador.
 3. Faça as mudanças na pasta.
 4. No GitHub Desktop, confira a lista de arquivos, escreva [o que mudou](#mensagem-do-commit) e clique em **Commit to main**.
-5. Clique em **Push origin**. Sem esse passo, nada vai para o site.
+5. Clique em **Push origin**. Sem esse passo, nada é publicado.
 
 O GitHub recusa arquivo acima de 100 MB.
+
+## Os sites
+
+A [documentação](https://2e-tech.github.io/documentacao/) e os [vídeos](https://2e-tech.github.io/videos/) também são sites, em português de verdade e bons de ler no celular. É o link deles que se manda para um cliente.
+
+Eles são montados a partir dos mesmos arquivos e se atualizam cerca de um minuto depois do commit. Fez uma página nova? Ponha o link dela na lista **Tudo o que tem aqui** do [README da documentação](https://github.com/2E-Tech/documentacao/blob/main/README.md). O menu do site sai dessa lista.
+
+## Quando o contato mudar
+
+1. Mude primeiro em [contato](https://github.com/2E-Tech/documentacao/blob/main/01-empresa/contato.md), que é a referência.
+2. A [busca por 2e_tech](https://github.com/search?q=org%3A2E-Tech+2e_tech&type=code) mostra os outros arquivos onde o Instagram aparece.
+3. O botão e a cidade do site estão nos [ajustes](https://github.com/2E-Tech/documentacao/blob/main/_config.yml).
+4. A busca não alcança o [perfil da organização](https://github.com/organizations/2E-Tech/settings/profile) nem o cabeçalho dos [modelos para imprimir](https://github.com/2E-Tech/documentacao/tree/main/05-modelos). Confira os dois.
 
 ## Mensagem do commit
 
