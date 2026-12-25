@@ -8,14 +8,16 @@ O orçamento é **grátis**, mesmo se você não aprovar. **[Chame @2e_tech no d
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/placa-mae.svg" width="56" alt=""><br><b>Placa-mãe</b><br>Não liga, apaga ou molhou</td>
-<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/notebook.svg" width="56" alt=""><br><b>Notebook</b><br>Não liga ou não carrega</td>
-<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/placa-de-video.svg" width="56" alt=""><br><b>Placa de vídeo</b><br>Tela preta, riscos ou trava</td>
+<td align="center" valign="top" width="50%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/placa-mae.svg" width="56" alt=""><br><b>Placa-mãe</b><br>Não liga, apaga ou molhou</td>
+<td align="center" valign="top" width="50%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/notebook.svg" width="56" alt=""><br><b>Notebook</b><br>Não liga ou não carrega</td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/curto-e-calor.svg" width="56" alt=""><br><b>Curto e calor</b><br>Esquenta ou desliga sozinho</td>
-<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/montagem-de-pc.svg" width="56" alt=""><br><b>Montagem de PC</b><br>Para jogo, trabalho ou edição</td>
-<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/manutencao-preventiva.svg" width="56" alt=""><br><b>Manutenção preventiva</b><br>Limpeza, pasta térmica e SSD</td>
+<td align="center" valign="top" width="50%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/placa-de-video.svg" width="56" alt=""><br><b>Placa de vídeo</b><br>Tela preta, riscos ou trava</td>
+<td align="center" valign="top" width="50%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/curto-e-calor.svg" width="56" alt=""><br><b>Curto e calor</b><br>Esquenta ou desliga sozinho</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/montagem-de-pc.svg" width="56" alt=""><br><b>Montagem de PC</b><br>Para jogo, trabalho ou edição</td>
+<td align="center" valign="top" width="50%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/manutencao-preventiva.svg" width="56" alt=""><br><b>Manutenção preventiva</b><br>Limpeza, pasta térmica e SSD</td>
 </tr>
 </table>
 
