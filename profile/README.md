@@ -8,14 +8,14 @@ O orçamento é **grátis**, mesmo se você decidir não consertar. **[Chame @2e
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/placa-mae.svg" width="56" alt=""><br><b>Placa-mãe</b><br>Não dá sinal, liga e apaga, molhou</td>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/notebook.svg" width="56" alt=""><br><b>Notebook</b><br>Não liga, não carrega, sem imagem</td>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/placa-de-video.svg" width="56" alt=""><br><b>Placa de vídeo</b><br>Riscos na tela, tela preta, trava no jogo</td>
+<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/placa-mae.svg" width="56" alt=""><br><b>Placa-mãe</b><br>Não dá sinal, liga e apaga, molhou</td>
+<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/notebook.svg" width="56" alt=""><br><b>Notebook</b><br>Não liga, não carrega, sem imagem</td>
+<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/placa-de-video.svg" width="56" alt=""><br><b>Placa de vídeo</b><br>Riscos, tela preta, trava no jogo</td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/curto-e-calor.svg" width="56" alt=""><br><b>Curto e calor</b><br>Desliga sozinho, cheiro de queimado</td>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/montagem-de-pc.svg" width="56" alt=""><br><b>Montagem de PC</b><br>Para jogo, trabalho ou edição</td>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/manutencao-preventiva.svg" width="56" alt=""><br><b>Manutenção preventiva</b><br>Limpeza, pasta térmica, memória e SSD</td>
+<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/curto-e-calor.svg" width="56" alt=""><br><b>Curto e calor</b><br>Desliga sozinho, cheiro de queimado</td>
+<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/montagem-de-pc.svg" width="56" alt=""><br><b>Montagem de PC</b><br>Para jogo, trabalho ou edição</td>
+<td align="center" valign="top" width="33%"><img src="https://raw.githubusercontent.com/2E-Tech/.github/main/profile/imagens/manutencao-preventiva.svg" width="56" alt=""><br><b>Manutenção preventiva</b><br>Limpeza, pasta térmica e SSD</td>
 </tr>
 </table>
 

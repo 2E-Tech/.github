@@ -2,6 +2,8 @@
 
 Texto se muda pelo site. Vídeo e pasta vão pelo GitHub Desktop.
 
+Os botões estão aqui com o nome em inglês, como no GitHub. Se o navegador traduzir a página, eles aparecem em português.
+
 ## Onde fica cada coisa
 
 | Quero mudar | Abra |
